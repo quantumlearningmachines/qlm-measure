@@ -1,5 +1,5 @@
 /**
- * @qlm/measure — Open Measurement SDK for Education AI
+ * qlm-measure — Open Measurement SDK for Education AI
  *
  * What it is:
  *   - A typed evidence-event vocabulary any tool can emit
